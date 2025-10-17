@@ -1,0 +1,158 @@
+* {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e3f2fd; /* Light sky blue */
+  color: #0d47a1; 
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 3rem;
+  color: #0277bd;
+  font-weight: bold;
+}
+
+.input_holder {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input,
+button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+input {
+  background-color: #ffffff;
+  color: #0d47a1;
+  width: 250px;
+  border: 2px solid #81d4fa;
+}
+
+input::placeholder {
+  color: #64b5f6;
+}
+
+button {
+  background-color: #0288d1;
+  color: #fff;
+  transition: 0.2s;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #01579b;
+}
+
+.list {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.toDo {
+  background-color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 8px; /* Rounded square */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #81d4fa;
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+  font-size: 18px;
+  color: #0288d1;
+}
+
+.icon:hover {
+  cursor: pointer;
+  color: #01579b;
+}
+
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #0000004f;
+  display: grid;
+  place-items: center;
+}
+
+.popup {
+  position: relative;
+  background-color: #ffffff;
+  width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 3px solid #0288d1;
+}
+
+.cross {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #0288d1;
+}
+
+.cross:hover {
+  color: #01579b;
+}
+
+.popup h1 {
+  text-align: center;
+  font-weight: 600;
+  color: #0277bd;
+}
+
+.popup__input_holder {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+
+.popup__input_holder input,
+.popup__input_holder button {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  border: 2px solid #81d4fa;
+}
+
+.popup__input_holder input::placeholder {
+  color: #64b5f6;
+}
+
+.popup__input_holder button:hover {
+  background-color: #bbdefb;
+}
+.popup__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
